@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <title>Nuestra Historia</title>
+    <script>
+      // GitHub Pages SPA deep-link forwarder (preserves /para-la-raque/regalo/1..4 QR scans)
+      (function () {
+        var l = window.location;
+        var segs = l.pathname.split("/").filter(Boolean);
+        var repoBase = segs.length > 0 ? "/" + segs[0] + "/" : "/";
+        var fullTarget = l.pathname + l.search;
+        l.replace(
+          l.protocol +
+            "//" +
+            l.host +
+            repoBase +
+            "?__spa=" +
+            encodeURIComponent(fullTarget) +
+            l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
